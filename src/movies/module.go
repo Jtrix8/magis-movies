@@ -4,7 +4,7 @@ import (
 	"flamingo.me/dingo"
 	"flamingo.me/flamingo/v3/framework/web"
 
-	"MagicMovies/src/movies/interfaces"
+	"MagicMovies/src/movies/controllers"
 )
 
 type Module struct{}
